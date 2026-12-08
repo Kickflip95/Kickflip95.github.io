@@ -1,10 +1,32 @@
-# Github Pages Starter-Kit
+# Orbit Pilot — GitHub Pages
+**Entwurf, nicht als fertige Datenschutzerklärung für den Release verwenden.**
 
-This starter kit contains example pages for several css frameworks, showing how to use them in github pages.
-Note that for uikit the full source code is included, giving your extra configurability options. The other frameworks also come with sass source for their css. So if you are building a project based on one of the other frameworks, make sure to use their respective sass source.
+## Installation
+1. Auf GitHub ein öffentliches Repository namens Kickflip95.github.io erstellen (falls nicht bereits vorhanden; bestehende Inhalte nicht überschreiben).
+2. Die entpackten Dateien direkt in die Repository-Wurzel hochladen (nicht den übergeordneten Ordner).
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Nach erfolgreichem Deployment: https://kickflip95.github.io/ — Datenschutz: https://kickflip95.github.io/privacy-en.html bzw. /privacy.html.
+5. HTTPS und Links auf einem Smartphone prüfen. Erst nach Abschluss der offenen Punkte die Erklärung im Store und Spiel verlinken.
+6. AdMob: exakten Publisher-Eintrag aus dem Konto übernehmen, als app-ads.txt im Root veröffentlichen. Die Beispieldatei ist bewusst nicht aktiv.
 
-See `index-*.html` for examples of the different css frameworks.
+## Vor Veröffentlichung
+- [ ] Rechtlichen Verantwortlichen und zulässige geschäftliche Kontaktadresse klären; keine private Wohnadresse automatisch einsetzen. Studioalias ersetzt nicht zwingend den rechtlichen Namen.
+- [ ] Zielgruppe und Alterslogik bestimmen; bei Kindern Google Play Families/COPPA etc. separat prüfen.
+- [ ] Tatsächliche SDK-Versionen, Datenarten, Events, Empfänger und Länder/Transfergarantien bestätigen.
+- [ ] Werbepartner, Consent, Personalisierung, Speicherfristen und Google-Vertragsgesellschaften prüfen.
+- [ ] Analytics-Erhebung standardmässig sperren, bis erforderliche Einwilligung erteilt ist. Crashlytics getrennt prüfen und konfigurieren.
+- [ ] UMP bei jedem Start aktualisieren, CanRequestAds prüfen, Datenschutzoptionen anbieten.
+- [ ] Widerruf, Ablehnung, Offline-Modus und Android-Backup-Einstellungen testen.
+- [ ] Aufbewahrung, Rechtsgrundlagen, Lösch-/Auskunftsverfahren festlegen.
+- [ ] DE/EN synchronisieren, alle Platzhalter und Entwurfshinweise erst nach Prüfung entfernen.
+- [ ] Play Console Data Safety, Werbung, Zielgruppe und Händlerstatus wahrheitsgemäss ausfüllen.
+- [ ] GitHub-Profil/Commit-E-Mail prüfen, falls private Daten nicht veröffentlicht werden sollen.
 
-This setup works out of the box with github pages, but if you want to keep things local, this is also pretty simple. Just install `jekyll` into your local system. Getting jekyll up and running entails installing ruby first. I suggest to use the [rbenv](https://github.com/rbenv/rbenv) for that purpose.
-
-Once ruby is up an running, getting jekyll is as easy as uttering: `gem install bundler jekyll`. See the [jekyll](https://jekyllrb.com) website for details.
+## Offizielle Quellen
+- https://www.edoeb.admin.ch/de/informationspflicht
+- https://support.google.com/googleplay/android-developer/answer/9859455
+- https://developers.google.com/admob/unity/privacy
+- https://developers.google.com/admob/android/privacy/play-data-disclosure
+- https://firebase.google.com/support/privacy
+- https://support.google.com/analytics/answer/7667196
+- https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
